@@ -12,7 +12,7 @@
     "abstractText": "A production-grade computer vision pipeline fusing YOLOv11s defect detection, MobileSAM 2 zero-shot segmentation, monocular depth severity estimation, and dual-domain anti-spoofing (ELA + 2D FFT) with a LangGraph 4-agent co-processor executing EIP-712 smart contract settlements on Base Sepolia L2.",
     "projectLink": "https://aegis-vision-eta.vercel.app",
     "githubLink": "https://github.com/JeedimetlaCharan704/aegis-vision",
-    "fileUrl": "https://github.com/JeedimetlaCharan704/aegis-vision/raw/main/COMPUTER_VISION_PROJECT_REPORT.docx",
-    "fileName": "COMPUTER_VISION_PROJECT_REPORT.docx"
+    "fileUrl": "https://github.com/JeedimetlaCharan704/cv-project-submissions/raw/main/uploads/COMPUTER_VISIONnn_PROJECT_REPORT.pdf",
+    "fileName": "COMPUTER_VISIONnn_PROJECT_REPORT.pdf"
   }
 ]
