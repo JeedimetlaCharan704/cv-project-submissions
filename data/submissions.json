@@ -1,0 +1,18 @@
+[
+  {
+    "id": "CV-2026-LG09",
+    "submittedAt": "2026-11-28T10:30:00.000Z",
+    "studentName": "Jeedimetla Charan",
+    "rollNo": "241U1R3026",
+    "branch": "CSE-DS",
+    "phone": "9876543210",
+    "teamMembers": "Rakesh Jakkula (214U1R3020)",
+    "projectTitle": "AegisVision: Autonomous Multi-Agent Visual Defect Inspection & Verifiable Smart Contract Settlement Protocol",
+    "domain": "Computer Vision + Agentic AI + Blockchain",
+    "abstractText": "A production-grade computer vision pipeline fusing YOLOv11s defect detection, MobileSAM 2 zero-shot segmentation, monocular depth severity estimation, and dual-domain anti-spoofing (ELA + 2D FFT) with a LangGraph 4-agent co-processor executing EIP-712 smart contract settlements on Base Sepolia L2.",
+    "projectLink": "https://aegis-vision-eta.vercel.app",
+    "githubLink": "https://github.com/JeedimetlaCharan704/aegis-vision",
+    "fileUrl": "https://github.com/JeedimetlaCharan704/aegis-vision/raw/main/COMPUTER_VISION_PROJECT_REPORT.docx",
+    "fileName": "COMPUTER_VISION_PROJECT_REPORT.docx"
+  }
+]
